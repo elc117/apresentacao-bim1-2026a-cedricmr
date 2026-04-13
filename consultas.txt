@@ -1,0 +1,12 @@
+
+Atena é a deusa do que?
+god(atena,X)
+
+Atena é filha de quem?
+lista_pais_de(atena, X).
+
+Quais são os deuses primordiais?
+primordialis(X).
+
+Zeus é um deus do Olimpo?
+olimpois(zeus).
